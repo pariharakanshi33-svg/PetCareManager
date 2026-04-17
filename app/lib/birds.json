@@ -1,0 +1,47 @@
+[
+  {
+    "id": "parakeet",
+    "name": "Parakeet (Budgie)",
+    "temperament": "Playful, energetic, sociable",
+    "energy_level": 4,
+    "grooming_needs": 2,
+    "health_risks": "Respiratory issues, vitamin A deficiency",
+    "description": "Small, active birds that love social interaction."
+  },
+  {
+    "id": "cockatiel",
+    "name": "Cockatiel",
+    "temperament": "Cuddly, gentle, whistles",
+    "energy_level": 3,
+    "grooming_needs": 2,
+    "health_risks": "Egg binding, respiratory infections",
+    "description": "Affectionate birds known for their crests and whistling."
+  },
+  {
+    "id": "african-grey",
+    "name": "African Grey Parrot",
+    "temperament": "Highly intelligent, sensitive, vocal",
+    "energy_level": 3,
+    "grooming_needs": 3,
+    "health_risks": "Feather plucking, calcium deficiency",
+    "description": "Brilliant mimics that require significant mental stimulation."
+  },
+  {
+    "id": "macaw",
+    "name": "Macaw",
+    "temperament": "Loud, playful, devoted",
+    "energy_level": 5,
+    "grooming_needs": 3,
+    "health_risks": "Beak malformations, viral diseases",
+    "description": "Large, colorful parrots with strong personalities."
+  },
+  {
+    "id": "canary",
+    "name": "Canary",
+    "temperament": "Independent, shy, melodic singers",
+    "energy_level": 2,
+    "grooming_needs": 1,
+    "health_risks": "Air sac mites, obesity",
+    "description": "Beautiful singers that prefer less direct handling."
+  }
+]
